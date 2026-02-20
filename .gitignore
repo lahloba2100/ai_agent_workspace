@@ -1,0 +1,34 @@
+# Python
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Virtual Environment
+.venv/
+venv/
+*venv/
+
+# Logs
+*.log
+output.log
+startup.log
+import_test.log
+
+# IDE
+.vscode/
+.idea/
+
+# Config & Session Data (user-specific)
+assistant_config.json
+assistant_settings.json
+chat_sessions/
+
+# Temporary files
+temp_run.py
+*.tmp
+*.bak
+
+# OS
+.DS_Store
+Thumbs.db

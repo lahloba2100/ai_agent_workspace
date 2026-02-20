@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=AGI Assistant
+Comment=AI Logic & Coding Assistant
+Exec=/home/linux/Downloads/projects/ai_agent_workspace/run.sh
+Icon=system-run
+Path=/home/linux/Downloads/projects/ai_agent_workspace
+Terminal=false
+Categories=Development;TextEditor;
